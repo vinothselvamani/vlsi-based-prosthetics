@@ -1,0 +1,11 @@
+D8_95 seed 13 exit 0 | 97.64 MHz (PASS at 95.00 MHz)
+D8_95 seed 11 exit 0 | 100.22 MHz (PASS at 95.00 MHz)
+D8_95 seed 12 exit 0 | 103.99 MHz (PASS at 95.00 MHz)
+D8_95 seed 15 exit 0 | 96.43 MHz (PASS at 95.00 MHz)
+D8_95 seed 17 exit 0 | 102.65 MHz (PASS at 95.00 MHz)
+D8_95 seed 16 exit 0 | 102.48 MHz (PASS at 95.00 MHz)
+D8_95 seed 20 exit 0 | 96.81 MHz (PASS at 95.00 MHz)
+D8_95 seed 14 exit 0 | 101.38 MHz (PASS at 95.00 MHz)
+D8_95 seed 18 exit 124 | 103.77 MHz (PASS at 95.00 MHz)
+D8_95 seed 19 exit 124 | 101.34 MHz (PASS at 95.00 MHz)
+DONE

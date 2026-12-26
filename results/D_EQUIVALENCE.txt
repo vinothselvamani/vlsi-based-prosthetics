@@ -1,0 +1,5 @@
+D EQUIVALENCE (ITER=8, +5 cycles): 2692 vectors from A, 2692 from D, 0 value errors, 0 latency errors
+D EQUIVALENCE (ITER=4, +7 cycles): 2692 vectors from A, 2692 from D, 0 value errors, 0 latency errors
+D EQUIVALENCE (ITER=2, +11 cycles): 2692 vectors from A, 2692 from D, 0 value errors, 0 latency errors
+RTL vectors: 21168
+D features identical to the 677,376 verified values

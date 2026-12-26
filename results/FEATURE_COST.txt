@@ -1,0 +1,58 @@
+feat_top all-four identical to 677,376 verified values
+MAV core:  144 CCU2C; 475 LUT4; 457 TRELLIS_FF;
+RMS core:  1208 CCU2C; 2651 LUT4; 8 MULT18X18D; 3538 TRELLIS_FF;
+RMSseq core:  888 CCU2C; 3017 LUT4; 8 MULT18X18D; 1714 TRELLIS_FF;
+WL core:  216 CCU2C; 643 LUT4; 617 TRELLIS_FF;
+ZC core:  24 CCU2C; 171 LUT4; 137 TRELLIS_FF;
+ZCdb core:  184 CCU2C; 331 LUT4; 377 TRELLIS_FF;
+MAV_WL core:  360 CCU2C; 1117 LUT4; 945 TRELLIS_FF;
+MAV_ZCdb core:  328 CCU2C; 805 LUT4; 705 TRELLIS_FF;
+MAV_WL_ZCdb core:  408 CCU2C; 1280 LUT4; 1065 TRELLIS_FF;
+RMS_WL core:  1424 CCU2C; 3294 LUT4; 8 MULT18X18D; 4036 TRELLIS_FF;
+MAV_RMS core:  1352 CCU2C; 3126 LUT4; 8 MULT18X18D; 3876 TRELLIS_FF;
+ALL core:  1592 CCU2C; 3931 LUT4; 8 MULT18X18D; 4484 TRELLIS_FF;
+ALLdb core:  1616 CCU2C; 3931 LUT4; 8 MULT18X18D; 4484 TRELLIS_FF;
+ALLseq core:  1272 CCU2C; 4298 LUT4; 8 MULT18X18D; 2660 TRELLIS_FF;
+MAV seed 21 exit 0 | 133.64 MHz (PASS at 95.00 MHz)
+MAV seed 22 exit 0 | 134.92 MHz (PASS at 95.00 MHz)
+MAV seed 23 exit 0 | 135.48 MHz (PASS at 95.00 MHz)
+RMS seed 21 exit 0 | 108.14 MHz (PASS at 95.00 MHz)
+RMSseq seed 21 exit 0 | 60.39 MHz (FAIL at 95.00 MHz)
+RMS seed 23 exit 0 | 110.51 MHz (PASS at 95.00 MHz)
+WL seed 21 exit 0 | 104.03 MHz (PASS at 95.00 MHz)
+RMS seed 22 exit 0 | 107.43 MHz (PASS at 95.00 MHz)
+WL seed 22 exit 0 | 105.13 MHz (PASS at 95.00 MHz)
+ZC seed 21 exit 0 | 199.20 MHz (PASS at 95.00 MHz)
+ZC seed 22 exit 0 | 207.38 MHz (PASS at 95.00 MHz)
+ZC seed 23 exit 0 | 196.19 MHz (PASS at 95.00 MHz)
+WL seed 23 exit 0 | 103.83 MHz (PASS at 95.00 MHz)
+ZCdb seed 21 exit 0 | 83.92 MHz (FAIL at 95.00 MHz)
+ZCdb seed 22 exit 0 | 78.66 MHz (FAIL at 95.00 MHz)
+ZCdb seed 23 exit 0 | 85.33 MHz (FAIL at 95.00 MHz)
+MAV_WL seed 21 exit 0 | 105.26 MHz (PASS at 95.00 MHz)
+MAV_WL seed 22 exit 0 | 105.95 MHz (PASS at 95.00 MHz)
+RMSseq seed 23 exit 0 | 61.61 MHz (FAIL at 95.00 MHz)
+MAV_ZCdb seed 21 exit 0 | 83.61 MHz (FAIL at 95.00 MHz)
+MAV_ZCdb seed 22 exit 0 | 84.62 MHz (FAIL at 95.00 MHz)
+MAV_WL seed 23 exit 0 | 105.41 MHz (PASS at 95.00 MHz)
+MAV_ZCdb seed 23 exit 0 | 87.40 MHz (FAIL at 95.00 MHz)
+RMSseq seed 22 exit 0 | 60.73 MHz (FAIL at 95.00 MHz)
+MAV_WL_ZCdb seed 22 exit 0 | 78.00 MHz (FAIL at 95.00 MHz)
+MAV_WL_ZCdb seed 21 exit 0 | 79.10 MHz (FAIL at 95.00 MHz)
+MAV_WL_ZCdb seed 23 exit 0 | 81.99 MHz (FAIL at 95.00 MHz)
+RMS_WL seed 21 exit 0 | 100.90 MHz (PASS at 95.00 MHz)
+MAV_RMS seed 21 exit 0 | 108.38 MHz (PASS at 95.00 MHz)
+MAV_RMS seed 23 exit 0 | 108.80 MHz (PASS at 95.00 MHz)
+ALL seed 21 exit 0 | 101.72 MHz (PASS at 95.00 MHz)
+RMS_WL seed 22 exit 0 | 101.26 MHz (PASS at 95.00 MHz)
+RMS_WL seed 23 exit 0 | 100.11 MHz (PASS at 95.00 MHz)
+ALL seed 23 exit 0 | 100.25 MHz (PASS at 95.00 MHz)
+ALLdb seed 21 exit 0 | 80.26 MHz (FAIL at 95.00 MHz)
+ALLdb seed 22 exit 0 | 80.58 MHz (FAIL at 95.00 MHz)
+ALLdb seed 23 exit 0 | 84.16 MHz (FAIL at 95.00 MHz)
+ALLseq seed 22 exit 0 | 61.32 MHz (FAIL at 95.00 MHz)
+ALLseq seed 23 exit 0 | 60.84 MHz (FAIL at 95.00 MHz)
+MAV_RMS seed 22 exit 124 | 104.06 MHz (PASS at 95.00 MHz)
+ALL seed 22 exit 124 | 106.52 MHz (PASS at 95.00 MHz)
+ALLseq seed 21 exit 124 | 63.12 MHz (FAIL at 95.00 MHz)
+DONE
